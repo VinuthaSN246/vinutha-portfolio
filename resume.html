@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resume | Vinutha S N</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <header class="site-header">
+        <nav class="navbar container" aria-label="Primary Navigation">
+            <a href="index.html" class="nav-brand">
+                <span class="brand-monogram">VS</span>
+                <span>Vinutha S N</span>
+            </a>
+
+            <div class="nav-controls">
+                <button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch to dark mode"></button>
+                <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">HOME</a></li>
+                <li><a href="resume.html" class="active">RESUME</a></li>
+                <li><a href="projects.html">PROJECTS</a></li>
+                <li><a href="biodata.html">BIO-DATA</a></li>
+                <li><a href="contact.html">CONTACT</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="section resume-page-section">
+            <div class="container">
+                <div class="resume-actions no-print">
+                    <p style="color: var(--text-secondary);">Single-page A4 resume formatted for clean PDF export.</p>
+                    <button id="printResumeBtn" class="btn btn-primary" type="button">
+                        Download / Print Resume
+                    </button>
+                </div>
+
+                <!-- Continuous Single-Page A4 Resume Document -->
+                <article class="resume-sheet">
+                    <!-- Resume Header -->
+                    <header class="resume-doc-header">
+                        <h1 class="resume-doc-name">VINUTHA S N</h1>
+                        <p class="resume-doc-subtitle">B.E. Computer Science and Engineering &bull; Shivamogga, Karnataka, India</p>
+                        <p class="resume-doc-contact">
+                            <a href="mailto:vvinutha885@gmail.com">vvinutha885@gmail.com</a> &bull; 7483791807
+                        </p>
+                    </header>
+
+                    <!-- 1. Career Objective -->
+                    <section class="resume-sec">
+                        <h2 class="resume-sec-title">Career Objective</h2>
+                        <p>
+                            To develop my technical skills and build innovative software solutions while continuously learning and growing as a software professional.
+                        </p>
+                    </section>
+
+                    <!-- 2. Education -->
+                    <section class="resume-sec">
+                        <h2 class="resume-sec-title">Education</h2>
+                        <div class="resume-entry">
+                            <div class="resume-entry-head">
+                                <h3>PES Institute of Technology and Management, Shivamogga</h3>
+                                <span class="resume-entry-date">Expected Graduation: 2028</span>
+                            </div>
+                            <p class="resume-entry-sub">Bachelor of Engineering &ndash; Computer Science and Engineering (Currently studying 3rd Year)</p>
+                        </div>
+                    </section>
+
+                    <!-- 3. Technical Skills -->
+                    <section class="resume-sec">
+                        <h2 class="resume-sec-title">Technical Skills</h2>
+                        <p class="resume-inline-list">
+                            C Programming &bull; Java &bull; Python &bull; HTML &bull; CSS &bull; JavaScript &bull; MySQL &bull; Git and GitHub
+                        </p>
+                    </section>
+
+                    <!-- 4. Projects -->
+                    <section class="resume-sec">
+                        <h2 class="resume-sec-title">Projects</h2>
+                        <div class="resume-entry">
+                            <h3>EcoTrack &ndash; AI-Powered Personal Carbon Footprint and Sustainability Assistant</h3>
+                            <p>
+                                A web application designed to help users calculate and understand their personal carbon footprint and encourage sustainable lifestyle choices.
+                            </p>
+                        </div>
+                        <div class="resume-entry">
+                            <h3>SERVICEBRIDGE &ndash; Local Service Connection Platform</h3>
+                            <p>
+                                A platform that connects customers with verified local service professionals such as plumbers, electricians and carpenters. It simplifies service booking through location-based matching, quotations, secure payments, real-time tracking and customer reviews.
+                            </p>
+                            <p class="resume-entry-sub"><strong>Technologies Used:</strong> React.js, Node.js, Express.js, MongoDB, Socket.IO, Leaflet Maps, Axios</p>
+                        </div>
+                        <div class="resume-entry">
+                            <h3>Karnataka Intelligent Query Engine</h3>
+                            <p>
+                                An AI-based project designed to answer queries related to Karnataka using structured information and intelligent reasoning.
+                            </p>
+                        </div>
+                    </section>
+
+                    <!-- 5. Certifications -->
+                    <section class="resume-sec">
+                        <h2 class="resume-sec-title">Certifications</h2>
+                        <ul class="resume-cert-list">
+                            <li>1. IBM SkillsBuild &ndash; Web Development Fundamentals</li>
+                            <li>2. Simplilearn &ndash; Generative AI for Beginners</li>
+                            <li>3. NPTEL &ndash; Programming in Java</li>
+                            <li>4. ExcelR &ndash; Internet of Things</li>
+                            <li>5. HackerRank &ndash; Problem Solving Basic</li>
+                            <li>6. GitHub Copilot &ndash; Prompt Engineering</li>
+                        </ul>
+                    </section>
+
+                    <!-- 6. Strengths -->
+                    <section class="resume-sec">
+                        <h2 class="resume-sec-title">Strengths</h2>
+                        <p class="resume-inline-list">Problem Solving &bull; Teamwork &bull; Communication</p>
+                    </section>
+
+                    <!-- 7. Career Interests -->
+                    <section class="resume-sec">
+                        <h2 class="resume-sec-title">Career Interests</h2>
+                        <p>Software Engineering, Web Development and Artificial Intelligence.</p>
+                    </section>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <h3>Vinutha S N</h3>
+                    <p>B.E. Computer Science and Engineering &bull; Shivamogga, Karnataka, India</p>
+                </div>
+                <div class="footer-socials">
+                    <a href="https://github.com/VinuthaSN246" target="_blank" rel="noopener noreferrer" class="footer-icon-link">GitHub</a>
+                    <a href="https://linkedin.com/in/vinutha-s-n-65123b335" target="_blank" rel="noopener noreferrer" class="footer-icon-link">LinkedIn</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; <span id="currentYear"></span> Vinutha S N. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <button id="backToTop" aria-label="Back to top">&uarr;</button>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>

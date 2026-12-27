@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vinutha S N | Personal Portfolio</title>
+    <!-- Google Fonts: Playfair Display & Poppins -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <!-- Common Stylesheet -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <header class="site-header">
+        <nav class="navbar container" aria-label="Primary Navigation">
+            <a href="index.html" class="nav-brand">
+                <span class="brand-monogram">VS</span>
+                <span>Vinutha S N</span>
+            </a>
+
+            <div class="nav-controls">
+                <button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch to dark mode"></button>
+                <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html" class="active">HOME</a></li>
+                <li><a href="resume.html">RESUME</a></li>
+                <li><a href="projects.html">PROJECTS</a></li>
+                <li><a href="biodata.html">BIO-DATA</a></li>
+                <li><a href="contact.html">CONTACT</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- 1. Hero Section -->
+        <section class="hero-section">
+            <div class="container hero-grid">
+                <div class="hero-content">
+                    <p class="hero-greeting">HELLO, I'M</p>
+                    <h1 class="hero-name">VINUTHA S N</h1>
+                    <p class="hero-role">Aspiring Software Engineer | Web Developer</p>
+                    <blockquote class="hero-quote">
+                        "I enjoy building meaningful digital experiences through technology and creativity."
+                    </blockquote>
+                    <p class="hero-intro">
+                        I am a 3rd Year Computer Science and Engineering student at PES Institute of Technology and Management, Shivamogga, passionate about crafting clean web applications and exploring Artificial Intelligence.
+                    </p>
+
+                    <div class="hero-actions">
+                        <a href="resume.html" class="btn btn-primary">View My Resume</a>
+                        <a href="projects.html" class="btn btn-secondary">Explore My Projects</a>
+                        <a href="contact.html" class="btn btn-outline">Contact Me</a>
+                    </div>
+
+                    <div class="hero-socials">
+                        <a href="https://github.com/VinuthaSN246" target="_blank" rel="noopener noreferrer" class="social-pill">
+                            GitHub
+                        </a>
+                        <a href="https://linkedin.com/in/vinutha-s-n-65123b335" target="_blank" rel="noopener noreferrer" class="social-pill">
+                            LinkedIn
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Compact Student Profile Composition ("VS" Monogram) -->
+                <div class="hero-visual">
+                    <div class="profile-composition">
+                        <div class="profile-top">
+                            <div class="monogram-badge" aria-label="VS Monogram">VS</div>
+                            <div class="profile-badge-meta">
+                                <span class="profile-eyebrow">Academic Profile</span>
+                                <span class="profile-year-pill">Class of 2028</span>
+                            </div>
+                        </div>
+
+                        <div class="profile-divider"></div>
+
+                        <div class="profile-details">
+                            <p class="profile-degree">B.E. Computer Science and Engineering</p>
+                            <p class="profile-college">PES Institute of Technology and Management</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 2. About Me Section -->
+        <section class="section section-alt reveal" id="about">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-eyebrow">About Me</span>
+                    <h2 class="section-title">Academic &amp; Personal Profile</h2>
+                    <p class="section-subtitle">
+                        Building a strong foundation in software engineering, web development, and intelligent systems.
+                    </p>
+                </div>
+
+                <div class="about-grid">
+                    <div class="card">
+                        <h3>Who I Am</h3>
+                        <p style="margin-top: 0.75rem; color: var(--text-secondary);">
+                            I am Vinutha S N, currently pursuing my Bachelor of Engineering in Computer Science and Engineering (3rd Year) at PES Institute of Technology and Management, Shivamogga, Karnataka, India.
+                        </p>
+                        <p style="margin-top: 0.85rem; color: var(--text-secondary);">
+                            I enjoy turning ideas into structured, user-friendly software solutions and continuously strengthening my problem-solving skills through academic projects and certifications.
+                        </p>
+                    </div>
+
+                    <div class="about-facts">
+                        <div class="fact-item">
+                            <span class="fact-label">College</span>
+                            <span class="fact-value">PES Institute of Technology and Management, Shivamogga</span>
+                        </div>
+                        <div class="fact-item">
+                            <span class="fact-label">Degree &amp; Branch</span>
+                            <span class="fact-value">B.E. – Computer Science and Engineering</span>
+                        </div>
+                        <div class="fact-item">
+                            <span class="fact-label">Current Year</span>
+                            <span class="fact-value">3rd Year (Expected Graduation: 2028)</span>
+                        </div>
+                        <div class="fact-item">
+                            <span class="fact-label">Location</span>
+                            <span class="fact-value">Shivamogga, Karnataka, India</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. Technical Skills Preview -->
+        <section class="section reveal" id="skills">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-eyebrow">Capabilities</span>
+                    <h2 class="section-title">Technical Skills Preview</h2>
+                    <p class="section-subtitle">Core programming languages, web technologies, and tools I work with.</p>
+                </div>
+
+                <div class="skills-grid">
+                    <div class="skill-card"><h3>C Programming</h3></div>
+                    <div class="skill-card"><h3>Java</h3></div>
+                    <div class="skill-card"><h3>Python</h3></div>
+                    <div class="skill-card"><h3>HTML</h3></div>
+                    <div class="skill-card"><h3>CSS</h3></div>
+                    <div class="skill-card"><h3>JavaScript</h3></div>
+                    <div class="skill-card"><h3>MySQL</h3></div>
+                    <div class="skill-card"><h3>Git and GitHub</h3></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. Featured Projects -->
+        <section class="section section-alt reveal" id="featured-projects">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-eyebrow">Portfolio</span>
+                    <h2 class="section-title">Featured Projects</h2>
+                    <p class="section-subtitle">Selected academic and personal projects demonstrating full-stack and AI concepts.</p>
+                </div>
+
+                <div class="projects-grid">
+                    <article class="project-card">
+                        <div>
+                            <span class="project-number">Project 01</span>
+                            <div class="project-illustration" aria-hidden="true">
+                                <svg width="120" height="72" viewBox="0 0 120 72" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <circle cx="60" cy="36" r="28" fill="#DCEEF7" stroke="#6B422F" stroke-width="2"/>
+                                    <path d="M46 42C46 30 56 22 72 22C72 38 64 48 52 48C49 48 47 46 46 42Z" fill="#B7DDF2" stroke="#3E2A20" stroke-width="2"/>
+                                    <path d="M48 45L64 30" stroke="#3E2A20" stroke-width="2" stroke-linecap="round"/>
+                                </svg>
+                            </div>
+                            <h3>EcoTrack – AI-Powered Personal Carbon Footprint and Sustainability Assistant</h3>
+                            <p>
+                                A web application that helps users calculate their carbon footprint and understand sustainable lifestyle choices.
+                            </p>
+                        </div>
+                        <a href="projects.html" class="btn btn-secondary">View Details</a>
+                    </article>
+
+                    <article class="project-card">
+                        <div>
+                            <span class="project-number">Project 02</span>
+                            <div class="project-illustration" aria-hidden="true">
+                                <svg width="120" height="72" viewBox="0 0 120 72" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <rect x="20" y="16" width="80" height="40" rx="10" fill="#DCEEF7" stroke="#6B422F" stroke-width="2"/>
+                                    <circle cx="42" cy="36" r="10" fill="#B7DDF2" stroke="#3E2A20" stroke-width="2"/>
+                                    <circle cx="78" cy="36" r="10" fill="#FFFFFF" stroke="#3E2A20" stroke-width="2"/>
+                                    <path d="M52 36H68" stroke="#3E2A20" stroke-width="2" stroke-linecap="round"/>
+                                    <path d="M63 31L68 36L63 41" stroke="#3E2A20" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                            </div>
+                            <h3>SERVICEBRIDGE – Local Service Connection Platform</h3>
+                            <p>
+                                ServiceBridge is a platform that connects customers with verified local service professionals such as plumbers, electricians, and carpenters. It simplifies service booking through location-based matching, quotations, secure payments, real-time tracking, and customer reviews.
+                            </p>
+                        </div>
+                        <a href="projects.html" class="btn btn-secondary">View Details</a>
+                    </article>
+
+                    <article class="project-card">
+                        <div>
+                            <span class="project-number">Project 03</span>
+                            <div class="project-illustration" aria-hidden="true">
+                                <svg width="120" height="72" viewBox="0 0 120 72" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <rect x="24" y="14" width="72" height="44" rx="10" fill="#DCEEF7" stroke="#6B422F" stroke-width="2"/>
+                                    <circle cx="48" cy="36" r="9" fill="#B7DDF2" stroke="#3E2A20" stroke-width="2"/>
+                                    <circle cx="72" cy="36" r="9" fill="#FFFFFF" stroke="#3E2A20" stroke-width="2"/>
+                                    <path d="M57 36H63" stroke="#3E2A20" stroke-width="2" stroke-linecap="round"/>
+                                </svg>
+                            </div>
+                            <h3>Karnataka Intelligent Query Engine</h3>
+                            <p>
+                                An AI-based project designed to answer queries related to Karnataka using structured information and intelligent reasoning.
+                            </p>
+                        </div>
+                        <a href="projects.html" class="btn btn-secondary">View Details</a>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. Career Interests -->
+        <section class="section reveal" id="interests">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-eyebrow">Focus Areas</span>
+                    <h2 class="section-title">Career Interests</h2>
+                    <p class="section-subtitle">Fields where I aim to contribute and grow as a software professional.</p>
+                </div>
+
+                <div class="skills-grid">
+                    <div class="card" style="text-align: center;">
+                        <h3>Software Engineering</h3>
+                        <p style="margin-top: 0.5rem; color: var(--text-secondary); font-size: 0.92rem;">
+                            Designing reliable, maintainable, and well-structured software systems.
+                        </p>
+                    </div>
+                    <div class="card" style="text-align: center;">
+                        <h3>Web Development</h3>
+                        <p style="margin-top: 0.5rem; color: var(--text-secondary); font-size: 0.92rem;">
+                            Crafting responsive, accessible, and engaging user interfaces.
+                        </p>
+                    </div>
+                    <div class="card" style="text-align: center;">
+                        <h3>Artificial Intelligence</h3>
+                        <p style="margin-top: 0.5rem; color: var(--text-secondary); font-size: 0.92rem;">
+                            Building intelligent applications that reason over structured data.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- 6. Footer -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <h3>Vinutha S N</h3>
+                    <p>B.E. Computer Science and Engineering &bull; Shivamogga, Karnataka, India</p>
+                </div>
+                <div class="footer-socials">
+                    <a href="https://github.com/VinuthaSN246" target="_blank" rel="noopener noreferrer" class="footer-icon-link">GitHub</a>
+                    <a href="https://linkedin.com/in/vinutha-s-n-65123b335" target="_blank" rel="noopener noreferrer" class="footer-icon-link">LinkedIn</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; <span id="currentYear"></span> Vinutha S N. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <button id="backToTop" aria-label="Back to top">&uarr;</button>
+
+    <!-- jQuery CDN & Custom Script -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>
